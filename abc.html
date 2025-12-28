@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎂 Birthday Surprise 🎂</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Canvas hiệu ứng -->
+  <canvas id="effects"></canvas>
+
+  <!-- Màn hình nhập mật khẩu -->
+  <div class="lock-screen" id="lockScreen">
+    <h2>🔒 Nhập ngày sinh nhật</h2>
+    <p>(ví dụ: 12052005)</p>
+
+    <input
+      type="password"
+      id="passwordInput"
+      placeholder="Ngày sinh 🎂"
+    >
+
+    <button onclick="checkPassword()">Mở quà 🎁</button>
+
+    <p id="error">Sai rồi đó 🥺 thử lại nha</p>
+  </div>
+
+  <!-- Nội dung sinh nhật -->
+  <div class="card hidden" id="birthdayCard">
+    <h1>🎉 Happy Birthday 🎉</h1>
+
+    <img src="anh1.jpg" class="photo" alt="Ảnh người được chúc">
+
+    <p class="message">
+      생일 축하해요 🎂💖<br><br>
+
+      오늘은 세상에서 가장 소중한 사람이 태어난 날이에요 ✨  
+      항상 웃을 수 있고,  
+      항상 따뜻한 사람들로 둘러싸여 있고,  
+      네가 선택한 길이 언제나 빛나길 바랄게요 🌙<br><br>
+
+      Chúc chị Ngọc tuổi mới thật nhiều niềm vui,  
+      bình yên, hạnh phúc  
+      và luôn được yêu thương theo cách dịu dàng nhất 💕
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
